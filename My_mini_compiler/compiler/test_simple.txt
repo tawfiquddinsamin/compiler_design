@@ -1,0 +1,4 @@
+shuru
+x = 5
+print x
+sesh

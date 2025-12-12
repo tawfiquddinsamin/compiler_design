@@ -1,0 +1,24 @@
+shuru
+x = 10
+y = 20.5
+z = "hello"
+
+print x
+print y
+print z
+
+a = x + 5
+print a
+
+b = y + 3.2
+print b
+
+c = "world"
+d = z + c
+print d
+
+jodi x > 5 tahole
+  print "x is greater than 5"
+sesh
+
+sesh

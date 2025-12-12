@@ -1,0 +1,6 @@
+shuru
+z = "hello"
+c = "world"
+d = z + c
+print d
+sesh

@@ -1,0 +1,4 @@
+shuru
+z = "hello"
+print z
+sesh

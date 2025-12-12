@@ -1,0 +1,10 @@
+shuru
+x = 10
+a = x + 5
+print a
+
+z = "hello"
+c = "world"
+d = z + c
+print d
+sesh
